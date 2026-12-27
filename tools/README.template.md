@@ -23,15 +23,16 @@ I build backend services for recurring payments at [Cashfree Payments](https://w
 <a href="https://github.com/Rizvi-Faiz/Food-Ordering-Microservices-App-in_ASP.NET-WEBAPI"><img src="assets/card-food.svg" width="416" alt="Food ordering: four APIs behind one web app"></a>
 <a href="https://github.com/Rizvi-Faiz/Travelling-Postman"><img src="assets/card-postman.svg" width="416" alt="Travelling Postman: plans mail routes for India Post, won Smart India Hackathon"></a>
 
-### Game
+### Games
 
+<a href="https://midnight-goat.itch.io/overdraw-one-last-job"><img src="assets/card-overdraw.svg" width="416" alt="Overdraw: One Last Job, an arcade shooter where health is ammo"></a>
 <a href="https://github.com/Rizvi-Faiz/Flappy_Bird"><img src="assets/card-flappy.svg" width="416" alt="Flappy Bird, rebuilt for the browser"></a>
 
 ### Tech stack
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stack-phone.svg">
-  <img src="assets/stack.svg" width="100%" alt="Go, Java, Spring Boot, Node.js, Express, .NET, Kafka, AWS SQS, ActiveMQ, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, AWS, Kubernetes, Docker, Argo CD, Grafana, Kibana, Python, LangChain, Gemini, FAISS, React, Next.js, TypeScript, Tailwind CSS">
+  <img src="assets/stack.svg" width="100%" alt="Go, Java, Spring Boot, Node.js, Express, .NET, Kafka, AWS SQS, ActiveMQ, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, AWS, Kubernetes, Docker, Argo CD, Grafana, Kibana, Python, LangChain, Gemini, FAISS, React, Next.js, TypeScript, Tailwind CSS, Godot, Blender">
 </picture>
 
 ### Live numbers

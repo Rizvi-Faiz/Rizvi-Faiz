@@ -2,7 +2,7 @@
 A GitHub Action runs this every night. Needs GITHUB_TOKEN; without it the last saved numbers are used.
 A public repo joins the AI line by itself when it gets one of the GitHub topics in AI_LINE.
 Things to edit by hand: STOPS, STACK, AI_LINE, CARDS, and tools/README.template.md."""
-import json, math, os, urllib.request
+import base64, json, math, os, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -39,6 +39,7 @@ STACK = [  # name, icon, icon colour (0 = text colour)
     ("AI", [("Python", "python", "#7fb0e0"), ("LangChain", "langchain", "#5fc9b0"), ("Gemini", "googlegemini", "#9db4ff"), ("FAISS", None, 0)]),
     ("Frontend", [("React", "react", "#61dafb"), ("Next.js", "nextdotjs", 0),
                   ("TypeScript", "typescript", "#5b9ee6"), ("Tailwind CSS", "tailwindcss", "#38bdf8")]),
+    ("Games", [("Godot", "godotengine", "#6db3e0"), ("Blender", "blender", "#ff9b45")]),
 ]
 # name, what it means, where I am, GitHub topics that add a repo here, projects that are already there
 AI_LINE = [
@@ -366,6 +367,12 @@ def art_chat(c):
             f'<path d="M234 95h116M234 114h78" stroke="{c["ink"]}" stroke-width="4" stroke-linecap="round"/>']
 
 
+def art_overdraw(c):
+    picture = base64.b64encode((HERE / "overdraw.jpg").read_bytes()).decode()
+    return [f'<clipPath id="k"><path d="M0 156V10a10 10 0 0 1 10-10H400a10 10 0 0 1 10 10V156z"/></clipPath>'
+            f'<image clip-path="url(#k)" width="410" height="156" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{picture}"/>']
+
+
 def art_flappy(c):
     pipes = "".join(f'<path d="M{x} 0V{t}M{x} {t + 66}V156" stroke="{c["seen"]}" stroke-width="34"/><path d="M{x - 22} {t - 5}h44M{x - 22} {t + 71}h44" stroke="{c["seen"]}" stroke-width="10"/>'
                     for x, t in ((130, 62), (250, 26), (365, 52)))
@@ -375,6 +382,7 @@ def art_flappy(c):
 
 
 CARDS = {
+    "overdraw": ("Overdraw: One Last Job", "An arcade shooter where health is ammo.", "Five planets. Play it in the browser", "Godot · GDScript · Blender", art_overdraw),
     "flappy": ("Flappy Bird", "The classic, rebuilt for the browser.", "Made with the Cursor AI editor", "Next.js · TypeScript", art_flappy),
     "postman": ("Travelling Postman", "Plans mail routes for India Post.", "Won Smart India Hackathon, team of six", "Next.js · PostgreSQL · Mapbox · Python", art_postman),
     "sso": ("SSO system", "Sign in once, use two separate apps.", "Access tokens, refresh, Redis sessions", "Node.js · Express · Redis · JWT · Docker", art_sso),
