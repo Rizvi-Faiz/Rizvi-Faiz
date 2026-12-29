@@ -4,8 +4,8 @@
 <circle cx="27" cy="81" r="10" fill="#ad7826" opacity=".25"/><circle cx="27" cy="81" r="6.4" fill="#ad7826"/>
 <circle cx="27" cy="99" r="6.4" fill="#2c1b4c"/>
 <circle cx="27" cy="117" r="6.4" fill="#2c1b4c"/>
-<circle class="now" cx="27" cy="117" r="9" fill="none" stroke="#7fe7ff" stroke-width="2"/>
-<circle cx="27" cy="135" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
+<circle cx="27" cy="135" r="6.4" fill="#2c1b4c"/>
+<circle class="now" cx="27" cy="135" r="9" fill="none" stroke="#7fe7ff" stroke-width="2"/>
 <circle cx="27" cy="153" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
 <circle cx="27" cy="171" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
 <circle cx="27" cy="189" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
