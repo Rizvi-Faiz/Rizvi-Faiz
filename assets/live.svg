@@ -5,8 +5,8 @@
 <circle cx="41" cy="107" r="6.4" fill="#2c1b4c"/>
 <circle cx="41" cy="125" r="6.4" fill="#2c1b4c"/>
 <circle cx="41" cy="143" r="6.4" fill="#2c1b4c"/>
-<circle class="now" cx="41" cy="143" r="9" fill="none" stroke="#7fe7ff" stroke-width="2"/>
-<circle cx="41" cy="161" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
+<circle cx="41" cy="161" r="6.4" fill="#2c1b4c"/>
+<circle class="now" cx="41" cy="161" r="9" fill="none" stroke="#7fe7ff" stroke-width="2"/>
 <circle cx="41" cy="179" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
 <circle cx="41" cy="197" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
 <circle cx="59" cy="89" r="5.8" fill="none" stroke="#4b3473" stroke-width="1.2"/>
